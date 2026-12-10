@@ -9,7 +9,7 @@ body {
    overflow-x: hidden;
    background: #020817;
    color: white;
-   font-family: 'Courier New', monospace
+   font-family: 'Courier New', monospace;
 }
 
 .container {
@@ -31,7 +31,7 @@ body {
     background-position: 0 0, 25px 35px;
     opacity: 0.35;
     pointer-events: none;
-    animation: starsMove 20s linear infinite:
+    animation: starsMove 20s linear infinite;
 }
 
 @keyframes starsMove {
@@ -47,7 +47,7 @@ body {
 
 .intro {
     position: relative;
-    z-imdex: 2;
+    z-index: 2;
     text-align: center;
     animation: fadeIn 2s ease;
 }
@@ -73,6 +73,7 @@ body {
 #startButton {
     padding: 15px 35px;
     border: 1px solid #39a9ff;
+    background: transparent;
     color: #ffffff;
     font-family: inherit;
     font-size: 14px;
@@ -95,7 +96,7 @@ body {
     position: relative;
     z-index: 2;
     width: 100%;
-    max-width: 850;
+    max-width: 850px;
     min-height: 480px;
     background: rgba(2,10, 39, 0.94);
     border: 1px solid #1765b5;
@@ -114,7 +115,7 @@ body {
 }
     to {
        opacity: 1;
-       transform: scalae(1) translateY(0);
+       transform: scale(1) translateY(0);
     }
 }
 
@@ -148,11 +149,11 @@ body {
 }
 
 .dots span:nth-child(1) {
-    background: #ff5f56
+    background: #ff5f56;
 }
 
 .dots span:nth-child(2) {
-    bsckground: #ffbd2e;
+    background: #ffbd2e;
 }
 
 .dots span:nth-child(3) {
@@ -210,7 +211,7 @@ body {
     width: 9px;
     height: 18px;
     background: #ff4b4b;
-    box-shadow: 0 0 10px #px #ff3333;
+    box-shadow: 0 0 10px #ff3333;
     animation: blink 0.8s infinite;
 }
 
@@ -229,7 +230,7 @@ body {
    display: none;
     text-align: center;
     padding: 35px 20px;
-    animation: fadeIn 2s ease:
+    animation: fadeIn 2s ease;
 }
 
 .ending h2 {
@@ -239,7 +240,7 @@ body {
     text-shadow: 
         0 0 10px #168cff,
         0 0 25px #168cff;
-    margin-bottom: 20ox;
+    margin-bottom: 20px;
 }
 
 .ending p {
@@ -264,7 +265,7 @@ body {
     }
     to {
         opacity: 1;
-        tranform: translateY(0);
+        transform: translateY(0);
     }
 }
 
