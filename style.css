@@ -1,0 +1,293 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+   min-height: 100vh;
+   overflow-x: hidden;
+   background: #020817;
+   color: white;
+   font-family: 'Courier New', monospace
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.stars {
+    position: fixed;
+    inset: 0;
+    background-image:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(#4da6ff 1px, transparent 1px);
+    background-size: 50px 50px, 90px 90px;
+    background-position: 0 0, 25px 35px;
+    opacity: 0.35;
+    pointer-events: none;
+    animation: starsMove 20s linear infinite:
+}
+
+@keyframes starsMove {
+    from {
+       transform: translateY(0);
+    }
+    to {
+       transform: translateY(-50px);
+    }
+}
+
+/* INTRO PAGE */
+
+.intro {
+    position: relative;
+    z-imdex: 2;
+    text-align: center;
+    animation: fadeIn 2s ease;
+}
+
+.intro h1 {
+    font-size: clamp(28px, 5vw, 55px);
+    letter-spacing: 5px;
+    color: #ffffff;
+    text-shadow:
+        0 0 10px #168cff,
+        0 0 25px #168cff,
+        0 0 50px #0055ff;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    color: #9bcaff;
+    font-size: 15px;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+}  
+
+#startButton {
+    padding: 15px 35px;
+    border: 1px solid #39a9ff;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #087bff;
+    transition: 0.3s;
+}
+
+#startButton:hover {
+    background: #087bff;
+    box-shadow: 0 0 40px #087bff;
+    transform: scale(1.05);
+}
+
+/* TERMINAL WINDOW */
+
+.terminal {
+    display: none;
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 850;
+    min-height: 480px;
+    background: rgba(2,10, 39, 0.94);
+    border: 1px solid #1765b5;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow:
+        0 0 20px rgba(0, 110, 255, 0.5),
+        0 0 60px rgba(0, 80, 255, 0.2);
+    animation: terminalAppear 1s ease;
+}
+
+@keyframes terminalAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.9) translateY(20px);
+}
+    to {
+       opacity: 1;
+       transform: scalae(1) translateY(0);
+    }
+}
+
+/* TERMINAL HEADER */
+
+.terminal-header {
+    height: 45px;
+    display: flex;
+    align-items: center;
+    padding: 0 18px;
+    gap: 15px;
+    background: #07172d;
+    border-bottom: 1px solid #164879;
+}
+
+.terminal-header p {
+    color: #8bbfff;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.dots {
+    display: flex;
+    gap: 7px;
+}
+
+.dots span { 
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+}
+
+.dots span:nth-child(1) {
+    background: #ff5f56
+}
+
+.dots span:nth-child(2) {
+    bsckground: #ffbd2e;
+}
+
+.dots span:nth-child(3) {
+    background: #27c93f;
+}
+
+/* TERMINAL CONTENT */
+
+.terminal-body {
+    padding: 35px;
+    min-height: 350px;
+}
+
+.code-title {
+    color: #39a9ff;
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+    text-shadow: 0 0 10px #168cff;
+}
+
+#codeArea {
+    color: #d5eaff;
+    font-size: 14px;
+    line-height: 2;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    min-height: 200px;
+}
+
+.code-blue {
+    color: #4da6ff;
+}
+
+.code-purple {
+    color: #c792ea;
+}
+
+.code-green {
+    color: #7ee787;
+}
+
+.code-yellow {
+    color: #ffd580;
+}
+
+.code-red {
+    color: #ff7b72;
+}
+
+/* BLINKING CURSOR */
+
+.cursor {
+    display: inline-block;
+    width: 9px;
+    height: 18px;
+    background: #ff4b4b;
+    box-shadow: 0 0 10px #px #ff3333;
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+    0%, 50% {
+        opacity: 1;
+    }
+    51%, 100% {
+        opacity: 0;
+    }
+}
+
+/*ENDING */
+
+.ending {
+   display: none;
+    text-align: center;
+    padding: 35px 20px;
+    animation: fadeIn 2s ease:
+}
+
+.ending h2 {
+    color: #ffffff;
+    font-size: clamp(20px, 4vw, 32px);
+    letter-spacing: 3px;
+    text-shadow: 
+        0 0 10px #168cff,
+        0 0 25px #168cff;
+    margin-bottom: 20ox;
+}
+
+.ending p {
+    color: #9bcaff;
+    font-size: 13px;
+    letter-spacing: 2px;
+    line-height: 2;
+}
+
+.ending .signature {
+    margin-top: 25px;
+    color: #4da6ff;
+    text-shadow: 0 0 10px #168cff;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        tranform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+
+    .intro h1 {
+        letter-spacing: 2px;
+    }
+
+    .terminal-body {
+        padding: 20px;
+    }
+
+    #codeArea {
+        font-size: 12px;
+    }
+
+    .code-title {
+        font-size: 11px;
+    }
+}
